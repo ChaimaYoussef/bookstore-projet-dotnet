@@ -1,0 +1,48 @@
+# .gitignore for Root
+
+# Backend ignores
+backend/bin/
+backend/obj/
+backend/.vs/
+backend/API/bin/
+backend/API/obj/
+backend/Projet.BLL/bin/
+backend/Projet.BLL/obj/
+backend/Projet.BLL.Contract/bin/
+backend/Projet.BLL.Contract/obj/
+backend/Projet.Context/bin/
+backend/Projet.Context/obj/
+backend/Projet.DAL/bin/
+backend/Projet.DAL/obj/
+backend/Projet.DAL.Contracts/bin/
+backend/Projet.DAL.Contracts/obj/
+backend/Projet.Entities/bin/
+backend/Projet.Entities/obj/
+backend/Projet.Enums/bin/
+backend/Projet.Enums/obj/
+backend/Projet.Logs/bin/
+backend/Projet.Logs/obj/
+backend/Projet.Services/bin/
+backend/Projet.Services/obj/
+backend/Projet.Tests/bin/
+backend/Projet.Tests/obj/
+backend/Projet.ViewModel/bin/
+backend/Projet.ViewModel/obj/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Frontend ignores
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# OS files
+.DS_Store
+Thumbs.db

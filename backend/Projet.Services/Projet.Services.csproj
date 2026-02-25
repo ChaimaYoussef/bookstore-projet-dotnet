@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Projet.BLL.Contract\Projet.BLL.Contract.csproj" />
+    <ProjectReference Include="..\Projet.BLL\Projet.BLL.csproj" />
+    <ProjectReference Include="..\Projet.DAL.Contracts\Projet.DAL.Contracts.csproj" />
+    <ProjectReference Include="..\Projet.DAL\Projet.DAL.csproj" />
+    <ProjectReference Include="..\Projet.Entities\Projet.Entities.csproj" />
+    <ProjectReference Include="..\Projet.ViewModel\Projet.ViewModel.csproj" />
+  </ItemGroup>
+
+</Project>
